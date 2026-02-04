@@ -1,4 +1,5 @@
 # WASD Maze Runner Project
+[![video](https://img.youtube.com/vi/GUihXLs_n6w/0.jpg)](https://www.youtube.com/watch?v=GUihXLs_n6w)
 ## Code Structure:
 ### MapClass:
 - Loads and manages textures for various map elements like walls, traps, enemies, and items.
